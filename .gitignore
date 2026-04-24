@@ -19,10 +19,6 @@ env/
 # FAISS index (generated, not to commit)
 faiss_index/
 
-# PDF data files (may contain sensitive medical data)
-data/
-# BUT allow PDFs
-!data/*.pdf
 # OS
 .DS_Store
 Thumbs.db
